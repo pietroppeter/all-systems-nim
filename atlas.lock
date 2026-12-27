@@ -1,0 +1,86 @@
+{
+  "items": {
+    "fusion": {
+      "dir": "$deps/fusion",
+      "url": "https://github.com/nim-lang/fusion",
+      "commit": "0b0a0273b8df860cd54e3fcca7bb4c617244ac77",
+      "version": ""
+    },
+    "jsbind": {
+      "dir": "$deps/jsbind",
+      "url": "https://github.com/yglukhov/jsbind",
+      "commit": "d967f4b195f78f4c9775e4f9c9c9aacd440c99a5",
+      "version": ""
+    },
+    "jsony": {
+      "dir": "$deps/jsony",
+      "url": "https://github.com/treeform/jsony",
+      "commit": "bb647e1ca21af25ffdc423bcb96feeeeae963ca2",
+      "version": ""
+    },
+    "karax": {
+      "dir": "$deps/karax",
+      "url": "https://github.com/karaxnim/karax",
+      "commit": "a1eaaa87af756c21db4524c38cad4a004218f740",
+      "version": ""
+    },
+    "markdown": {
+      "dir": "$deps/markdown",
+      "url": "https://github.com/soasme/nim-markdown",
+      "commit": "5a7a7bafd1da23b25332316a7b888e6586f4177a",
+      "version": ""
+    },
+    "nimiSlides": {
+      "dir": "$deps/nimiSlides",
+      "url": "https://github.com/HugoGranstrom/nimib-reveal",
+      "commit": "7046ffe881a32cb59504b91828f668c6ac8f70aa",
+      "version": ""
+    },
+    "nimib": {
+      "dir": "$deps/nimib",
+      "url": "https://github.com/pietroppeter/nimib",
+      "commit": "7cfe29cefd76b5110a0c7798f540b8c693b065cf",
+      "version": ""
+    },
+    "parsetoml": {
+      "dir": "$deps/parsetoml",
+      "url": "https://github.com/NimParsers/parsetoml",
+      "commit": "d297f5a81be2472905d367aa675dcbbca6e7a5d2",
+      "version": ""
+    },
+    "ws": {
+      "dir": "$deps/ws",
+      "url": "https://github.com/treeform/ws",
+      "commit": "c9c0c7b51e2e83cc9305a895a0b144a297b4bea8",
+      "version": ""
+    }
+  },
+  "nimcfg": [
+    "############# begin Atlas config section ##########",
+    "--noNimblePath",
+    "--path:\"deps/fusion/src\"",
+    "--path:\"deps/jsbind\"",
+    "--path:\"deps/jsony/src\"",
+    "--path:\"deps/karax\"",
+    "--path:\"deps/markdown/src\"",
+    "--path:\"deps/nimiSlides/src\"",
+    "--path:\"deps/nimib/src\"",
+    "--path:\"deps/parsetoml/src\"",
+    "--path:\"deps/ws/src\"",
+    "############# end Atlas config section   ##########",
+    ""
+  ],
+  "nimbleFile": {
+    "filename": "all_systems_nim.nimble",
+    "content": [
+      "requires \"nimib >= 0.4.3\"",
+      "requires \"nimiSlides >= 0.4.0\"",
+      ""
+    ]
+  },
+  "hostOS": "linux",
+  "hostCPU": "amd64",
+  "nimVersion": "2.2.4 f7145dd26efeeeb6eeae6fff649db244d81b212d",
+  "gccVersion": "13.3.0",
+  "clangVersion": ""
+}

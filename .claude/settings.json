@@ -10,5 +10,17 @@
   "enabledPlugins": {
     "nimib@pietroppeter-skills": true,
     "phone-first@pietroppeter-skills": true
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-start-nim.sh\""
+          }
+        ]
+      }
+    ]
   }
 }
