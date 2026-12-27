@@ -1,0 +1,58 @@
+{
+  "about": "The plan of the talk: its phases, its sections and its slides, and how far each is. Shown by index.nim; deck.nim fails when it does not have the same slides. Change it in the pull request that changes the talk.",
+  "title": "Nim: an atypical systems language",
+  "where": "FOSDEM 2027, Open Source Systems Languages devroom, room AY2.108",
+  "day": "2027-01-31",
+  "time": "14:20 to 14:45",
+  "slot": 25,
+  "questions": 3,
+  "phases": [
+    {"id": "map", "title": "Map", "by": "2027-01-03", "done_when": "The room, the one message and an outline with minutes fit on one page.",
+     "steps": [
+       {"title": "The room: who is there, which talks come before and after", "status": "done"},
+       {"title": "The one message, in Pietro's words", "status": "planned"},
+       {"title": "The outline with minutes: a first draft is on this page, to change or confirm", "status": "started"},
+       {"title": "Which of the four promised demos lead, and which stay short", "status": "planned"}]},
+    {"id": "crossing", "title": "First crossing", "by": "2027-01-10", "done_when": "The whole talk has been said once, over placeholder slides, recorded and timed.",
+     "steps": [
+       {"title": "Say the whole talk once, recorded", "status": "planned"},
+       {"title": "Write down the minutes of each section", "status": "planned"},
+       {"title": "Turn the recording into speaker notes and a list of fixes", "status": "planned"}]},
+    {"id": "islands", "title": "Islands", "by": "2027-01-22", "done_when": "Every slide is drafted, and each section was said aloud when it was finished.", "slides": "drafted"},
+    {"id": "rehearsals", "title": "Rehearsals", "by": "2027-01-29", "done_when": "Two full runs fit the slot, and every slide is Pietro's or cut.", "slides": "yours"},
+    {"id": "day", "title": "The day", "by": "2027-01-31", "done_when": "The slides work offline on the laptop of the talk, with a PDF as a spare.",
+     "steps": [
+       {"title": "Open the deck offline on the laptop", "status": "planned"},
+       {"title": "Export a PDF as a spare", "status": "planned"},
+       {"title": "Give the talk", "status": "planned"}]},
+    {"id": "after", "title": "After", "by": "2027-02-07", "done_when": "The talk is out as a blog post, with a look back at what goes into Isoletta.",
+     "steps": [
+       {"title": "Publish the talk as a blog post", "status": "planned"},
+       {"title": "Look back: which parts helped, and which go into Isoletta", "status": "planned"}]}
+  ],
+  "sections": [
+    {"id": "surprise", "title": "The surprise", "minutes": 2, "slides": [
+      {"id": "title", "title": "Nim: an atypical systems language", "gives": "Title and speaker.", "status": "planned"},
+      {"id": "last-mile", "title": "The last mile", "gives": "A data scientist who did not know that systems languages existed, and the last mile of software: people who do not care what it is written in.", "status": "planned"},
+      {"id": "superpowers", "title": "Some sort of superpowers", "gives": "Meeting Nim: one real project where it did what Python could not.", "status": "planned"}]},
+    {"id": "spectrum", "title": "What is a systems language?", "minutes": 5, "slides": [
+      {"id": "eras", "title": "Each era had its own answer", "gives": "From the 1960s to the 2010s, each time defined against something else.", "status": "planned"},
+      {"id": "glue", "title": "Components and glue", "gives": "Ousterhout's split between languages that build components and languages that glue them, and what it means to cross it.", "status": "planned"},
+      {"id": "map", "title": "The spectrum", "gives": "From bare metal to the last mile: where languages sit, with Zig as the maximalist end.", "status": "planned"}]},
+    {"id": "nim", "title": "Nim along the spectrum", "minutes": 7, "slides": [
+      {"id": "one-language", "title": "One language, many stops", "gives": "Native code, JavaScript and a syntax close to Python, in one small example.", "status": "planned"},
+      {"id": "demo-science", "title": "Demo: a scientific stack", "gives": "Libraries and tools: speed and interop.", "status": "planned"},
+      {"id": "demo-cad", "title": "Demo: a small CAD", "gives": "Applications: the same model native and in the browser, with three.js.", "status": "planned"},
+      {"id": "demo-game", "title": "Demo: a game like sudoku", "gives": "The browser: where the user is.", "status": "planned"},
+      {"id": "demo-literate", "title": "Demo: literate programming", "gives": "The last mile: reports and documents, such as these slides.", "status": "planned"}]},
+    {"id": "d", "title": "Side quest: D, the near twin", "minutes": 3, "slides": [
+      {"id": "d-same", "title": "The same program twice", "gives": "One small program in D and in Nim, almost line by line.", "status": "planned"},
+      {"id": "d-different", "title": "Where they part", "gives": "Macros, backends, history and community.", "status": "planned"}]},
+    {"id": "zig", "title": "Side quest: Zig, the opposite bet", "minutes": 4, "slides": [
+      {"id": "zig-meet", "title": "Where they meet", "gives": "Walking over the fields of a type while compiling, in both.", "status": "planned"},
+      {"id": "zig-part", "title": "The code you wrote", "gives": "A Nim macro sees the expression, a Zig function only its value.", "status": "planned"},
+      {"id": "zig-bet", "title": "Two bets", "gives": "Zig: know exactly what the code does. Nim: write the code you wish you had.", "status": "planned"}]},
+    {"id": "close", "title": "Many languages", "minutes": 1, "slides": [
+      {"id": "diversity", "title": "Why many languages are a good thing", "gives": "Side quests bring something home. Thanks, and questions.", "status": "planned"}]}
+  ]
+}

@@ -1,0 +1,3 @@
+deps/*
+!deps/atlas.config
+docs/*.html
